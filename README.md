@@ -93,4 +93,4 @@ Open AI skill (in Brazilian Portuguese) for situational diagnosis, sanitary audi
 
 ## Ferramenta online gratuita
 
-Use direto no celular, sem instalar nada: https://boazmelo.github.io/
+Use direto no celular, sem instalar nada: https://boazmelo.github.io/diagnostico-odontologico-rdc-1002-anvisa/
